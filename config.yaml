@@ -1,0 +1,42 @@
+analysis:
+  cpu:
+    name: cpu_usage
+    unit: "%"
+    threshold:
+      low: 70.0
+      mid: 85.0
+      high: 95.0
+  memory:
+    name: memory_usage
+    unit: "%"
+    threshold:
+      low: 70.0
+      mid: 85.0
+      high: 95.0
+  latency:
+    name: latency_ms
+    unit: "ms"
+    threshold:
+      low: 150.0
+      mid: 250.0
+      high: 500.0
+  error_rate:
+    name: error_rate
+    threshold:
+      low: 0.01
+      mid: 0.03
+      high: 0.1
+  disk:
+    name: disk_usage
+    unit: "%"
+    threshold:
+      low: 80.0
+      mid: 85.0
+      high: 95.0
+  io_wait:
+    name: io_wait
+    unit: "%"
+    threshold:
+      low: 5.0
+      mid: 10.0
+      high: 20.0

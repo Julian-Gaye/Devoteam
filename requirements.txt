@@ -1,0 +1,4 @@
+PyYAML==6.0.3
+pydantic==2.13.4
+google-genai==2.8.0
+dotenv==0.9.9

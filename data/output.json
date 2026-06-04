@@ -1,0 +1,6129 @@
+{
+  "timestamp": "2023-10-11T21:30:00Z",
+  "insights": {
+    "average_latency_ms": 156.018,
+    "max_cpu_usage": 99.0,
+    "max_memory_usage": 92.0,
+    "error_rate": 0.03157999999999973,
+    "uptime_seconds": 1258200.0
+  },
+  "anomalies": [
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-01T12:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 86.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-01T12:00:00Z] memory_usage: 86% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 334.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-01T12:00:00Z] latency_ms: 334ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-01T12:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-01T12:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-01T12:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:00:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 79.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:00:00Z] memory_usage: 79% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 213.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:00:00Z] latency_ms: 213ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T15:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:00:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:30:00Z] cpu_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 76.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:30:00Z] memory_usage: 76% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 232.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:30:00Z] latency_ms: 232ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T15:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T15:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:00:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 75.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:00:00Z] memory_usage: 75% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 225.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:00:00Z] latency_ms: 225ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T16:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:00:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 75.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:30:00Z] cpu_usage: 75% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 75.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:30:00Z] memory_usage: 75% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 200.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:30:00Z] latency_ms: 200ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T16:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T16:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 76.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:00:00Z] cpu_usage: 76% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 78.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:00:00Z] memory_usage: 78% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 224.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:00:00Z] latency_ms: 224ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T17:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:00:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:30:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 77.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:30:00Z] memory_usage: 77% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 217.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:30:00Z] latency_ms: 217ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T17:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T17:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 198.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-01T19:30:00Z] latency_ms: 198ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-01T19:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-01T19:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-01T22:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-01T22:00:00Z] memory_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 368.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-01T22:00:00Z] latency_ms: 368ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-01T22:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-01T22:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-01T22:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-01T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T03:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T03:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 369.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-02T03:00:00Z] latency_ms: 369ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-02T03:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T03:00:00Z] disk_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-02T03:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-02T08:00:00Z] cpu_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T08:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 355.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-02T08:00:00Z] latency_ms: 355ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-02T08:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T08:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-02T08:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 208.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-02T10:30:00Z] latency_ms: 208ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-02T10:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-02T10:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 99.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-02T13:00:00Z] cpu_usage: 99% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T13:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 327.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-02T13:00:00Z] latency_ms: 327ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-02T13:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T13:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-02T13:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-02T18:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T18:00:00Z] memory_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 380.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-02T18:00:00Z] latency_ms: 380ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-02T18:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T18:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-02T18:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-02T23:00:00Z] cpu_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-02T23:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 349.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-02T23:00:00Z] latency_ms: 349ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-02T23:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-02T23:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-02T23:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-02T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-03T01:30:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 213.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-03T01:30:00Z] latency_ms: 213ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-03T01:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-03T01:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T04:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T04:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 369.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-03T04:00:00Z] latency_ms: 369ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-03T04:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T04:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-03T04:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T09:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T09:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 381.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-03T09:00:00Z] latency_ms: 381ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-03T09:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T09:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-03T09:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T14:00:00Z] cpu_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-03T14:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 384.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-03T14:00:00Z] latency_ms: 384ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-03T14:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T14:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-03T14:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 70.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-03T16:30:00Z] cpu_usage: 70% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 70.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-03T16:30:00Z] memory_usage: 70% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 205.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-03T16:30:00Z] latency_ms: 205ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-03T16:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-03T16:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-03T19:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T19:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 367.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-03T19:00:00Z] latency_ms: 367ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-03T19:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-03T19:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-03T19:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-03T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T00:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T00:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 331.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-04T00:00:00Z] latency_ms: 331ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-04T00:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T00:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-04T00:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T05:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T05:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 331.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-04T05:00:00Z] latency_ms: 331ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-04T05:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T05:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-04T05:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-04T07:30:00Z] cpu_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-04T07:30:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 187.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-04T07:30:00Z] latency_ms: 187ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-04T07:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 99.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-04T10:00:00Z] cpu_usage: 99% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 85.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T10:00:00Z] memory_usage: 85% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 333.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-04T10:00:00Z] latency_ms: 333ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-04T10:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T10:00:00Z] disk_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-04T10:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-04T15:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-04T15:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 374.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-04T15:00:00Z] latency_ms: 374ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-04T15:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T15:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-04T15:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T20:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-04T20:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 377.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-04T20:00:00Z] latency_ms: 377ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-04T20:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-04T20:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-04T20:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-04T22:30:00Z] memory_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 189.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-04T22:30:00Z] latency_ms: 189ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-04T22:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-04T22:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-04T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-05T01:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T01:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 346.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-05T01:00:00Z] latency_ms: 346ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-05T01:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T01:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-05T01:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-05T06:00:00Z] cpu_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T06:00:00Z] memory_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 331.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-05T06:00:00Z] latency_ms: 331ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-05T06:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T06:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-05T06:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T11:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T11:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 345.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-05T11:00:00Z] latency_ms: 345ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-05T11:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-05T11:00:00Z] disk_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-05T11:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 70.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-05T13:30:00Z] cpu_usage: 70% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-05T13:30:00Z] memory_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 188.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-05T13:30:00Z] latency_ms: 188ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-05T13:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-05T13:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-05T16:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 85.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T16:00:00Z] memory_usage: 85% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 325.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-05T16:00:00Z] latency_ms: 325ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-05T16:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T16:00:00Z] disk_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-05T16:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T21:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 86.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-05T21:00:00Z] memory_usage: 86% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 347.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-05T21:00:00Z] latency_ms: 347ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-05T21:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-05T21:00:00Z] disk_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-05T21:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-05T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T02:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T02:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 355.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-06T02:00:00Z] latency_ms: 355ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-06T02:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T02:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-06T02:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-06T04:30:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-06T04:30:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 200.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-06T04:30:00Z] latency_ms: 200ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-06T04:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-06T04:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-06T07:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T07:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 344.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-06T07:00:00Z] latency_ms: 344ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-06T07:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-06T07:00:00Z] disk_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-06T07:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T12:00:00Z] cpu_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T12:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 324.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-06T12:00:00Z] latency_ms: 324ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-06T12:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T12:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-06T12:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T17:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T17:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 320.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-06T17:00:00Z] latency_ms: 320ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-06T17:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T17:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-06T17:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-06T19:30:00Z] cpu_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 217.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-06T19:30:00Z] latency_ms: 217ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-06T19:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-06T19:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-06T22:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T22:00:00Z] memory_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 319.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-06T22:00:00Z] latency_ms: 319ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-06T22:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-06T22:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-06T22:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-06T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-07T03:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T03:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 350.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-07T03:00:00Z] latency_ms: 350ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-07T03:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-07T03:00:00Z] disk_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-07T03:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T08:00:00Z] cpu_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T08:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 327.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-07T08:00:00Z] latency_ms: 327ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-07T08:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T08:00:00Z] disk_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-07T08:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T10:30:00Z] cpu_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 70.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T10:30:00Z] memory_usage: 70% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 192.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T10:30:00Z] latency_ms: 192ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T10:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T10:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T13:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T13:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 342.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-07T13:00:00Z] latency_ms: 342ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-07T13:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-07T13:00:00Z] disk_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-07T13:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:00:00Z] cpu_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 78.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:00:00Z] memory_usage: 78% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 207.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:00:00Z] latency_ms: 207ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T15:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:00:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 78.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:30:00Z] cpu_usage: 78% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 76.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:30:00Z] memory_usage: 76% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 217.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:30:00Z] latency_ms: 217ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T15:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T15:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:00:00Z] cpu_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:00:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 214.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:00:00Z] latency_ms: 214ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T16:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:00:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 79.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:30:00Z] cpu_usage: 79% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:30:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 228.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:30:00Z] latency_ms: 228ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T16:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T16:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 75.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:00:00Z] cpu_usage: 75% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 73.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:00:00Z] memory_usage: 73% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 206.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:00:00Z] latency_ms: 206ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T17:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 7.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:00:00Z] io_wait: 7% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 76.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:30:00Z] cpu_usage: 76% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 77.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:30:00Z] memory_usage: 77% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 201.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:30:00Z] latency_ms: 201ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-07T17:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 7.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-07T17:30:00Z] io_wait: 7% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T18:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T18:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 319.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-07T18:00:00Z] latency_ms: 319ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-07T18:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T18:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-07T18:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-07T23:00:00Z] cpu_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T23:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 319.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-07T23:00:00Z] latency_ms: 319ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-07T23:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-07T23:00:00Z] disk_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-07T23:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-07T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T01:30:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 217.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T01:30:00Z] latency_ms: 217ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T01:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T01:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-08T04:00:00Z] cpu_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T04:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 336.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-08T04:00:00Z] latency_ms: 336ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-08T04:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T04:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-08T04:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T09:00:00Z] cpu_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T09:00:00Z] memory_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 345.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-08T09:00:00Z] latency_ms: 345ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-08T09:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T09:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-08T09:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-08T14:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T14:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 382.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-08T14:00:00Z] latency_ms: 382ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-08T14:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T14:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-08T14:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:00:00Z] cpu_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 74.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:00:00Z] memory_usage: 74% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 222.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:00:00Z] latency_ms: 222ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T15:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:00:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 74.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:30:00Z] cpu_usage: 74% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 76.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:30:00Z] memory_usage: 76% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 209.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:30:00Z] latency_ms: 209ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T15:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T15:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 74.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:00:00Z] cpu_usage: 74% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 74.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:00:00Z] memory_usage: 74% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 230.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:00:00Z] latency_ms: 230ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T16:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:00:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 77.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:30:00Z] cpu_usage: 77% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:30:00Z] memory_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 225.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:30:00Z] latency_ms: 225ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T16:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T16:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:00:00Z] cpu_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:00:00Z] memory_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 239.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:00:00Z] latency_ms: 239ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T17:00:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:00:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 78.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:30:00Z] cpu_usage: 78% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 75.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:30:00Z] memory_usage: 75% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 219.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:30:00Z] latency_ms: 219ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.04,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-08T17:30:00Z] error_rate: 0.04 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 5.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-08T17:30:00Z] io_wait: 5% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-08T19:00:00Z] cpu_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T19:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 318.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-08T19:00:00Z] latency_ms: 318ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-08T19:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-08T19:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-08T19:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-08T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-09T00:00:00Z] cpu_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 87.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T00:00:00Z] memory_usage: 87% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 340.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-09T00:00:00Z] latency_ms: 340ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-09T00:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T00:00:00Z] disk_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 14.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-09T00:00:00Z] io_wait: 14% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T05:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T05:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 361.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-09T05:00:00Z] latency_ms: 361ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-09T05:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T05:00:00Z] disk_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-09T05:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 214.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-09T07:30:00Z] latency_ms: 214ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-09T07:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T10:00:00Z] cpu_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T10:00:00Z] memory_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 377.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-09T10:00:00Z] latency_ms: 377ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-09T10:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T10:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-09T10:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T15:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 85.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T15:00:00Z] memory_usage: 85% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 353.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-09T15:00:00Z] latency_ms: 353ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-09T15:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-09T15:00:00Z] disk_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-09T15:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-09T20:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-09T20:00:00Z] memory_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 363.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-09T20:00:00Z] latency_ms: 363ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-09T20:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-09T20:00:00Z] disk_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-09T20:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 215.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-09T22:30:00Z] latency_ms: 215ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-09T22:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-09T22:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-09T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T01:00:00Z] cpu_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T01:00:00Z] memory_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 336.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-10T01:00:00Z] latency_ms: 336ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-10T01:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T01:00:00Z] disk_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-10T01:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T02:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T04:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T06:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T06:00:00Z] memory_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 320.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-10T06:00:00Z] latency_ms: 320ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-10T06:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 96.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T06:00:00Z] disk_usage: 96% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-10T06:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T07:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 99.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T11:00:00Z] cpu_usage: 99% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 86.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T11:00:00Z] memory_usage: 86% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 383.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-10T11:00:00Z] latency_ms: 383ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-10T11:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T11:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 12.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-10T11:00:00Z] io_wait: 12% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T12:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-10T13:30:00Z] cpu_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 201.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-10T13:30:00Z] latency_ms: 201ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-10T13:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T16:00:00Z] cpu_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-10T16:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 335.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-10T16:00:00Z] latency_ms: 335ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-10T16:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T16:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-10T16:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T17:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T19:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 98.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T21:00:00Z] cpu_usage: 98% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-10T21:00:00Z] memory_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 315.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-10T21:00:00Z] latency_ms: 315ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-10T21:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-10T21:00:00Z] disk_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-10T21:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T22:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T22:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T23:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-10T23:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T00:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T00:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T01:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T01:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 93.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T02:00:00Z] cpu_usage: 93% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 88.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T02:00:00Z] memory_usage: 88% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 343.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-11T02:00:00Z] latency_ms: 343ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-11T02:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 97.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-11T02:00:00Z] disk_usage: 97% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 13.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-11T02:00:00Z] io_wait: 13% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T02:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T03:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T03:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T04:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 71.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-11T04:30:00Z] memory_usage: 71% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 199.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-11T04:30:00Z] latency_ms: 199ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-11T04:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 6.0,
+      "threshold": 5.0,
+      "severity": "low",
+      "description": "[2023-10-11T04:30:00Z] io_wait: 6% (Threshold low: 5.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T05:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T05:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T06:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T06:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 91.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T07:00:00Z] cpu_usage: 91% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 84.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-11T07:00:00Z] memory_usage: 84% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 324.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-11T07:00:00Z] latency_ms: 324ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.12,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-11T07:00:00Z] error_rate: 0.12 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 89.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T07:00:00Z] disk_usage: 89% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-11T07:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T07:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T08:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T08:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T09:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T09:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T10:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T10:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T11:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T11:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T12:00:00Z] cpu_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 90.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T12:00:00Z] memory_usage: 90% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 377.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-11T12:00:00Z] latency_ms: 377ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.13,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-11T12:00:00Z] error_rate: 0.13 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 92.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T12:00:00Z] disk_usage: 92% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 11.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-11T12:00:00Z] io_wait: 11% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T12:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T13:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T13:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T14:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T14:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T15:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T15:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T16:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T16:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 95.0,
+      "threshold": 95.0,
+      "severity": "high",
+      "description": "[2023-10-11T17:00:00Z] cpu_usage: 95% (Threshold high: 95.0)"
+    },
+    {
+      "metric": "memory_usage",
+      "value": 86.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T17:00:00Z] memory_usage: 86% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 347.0,
+      "threshold": 250.0,
+      "severity": "medium",
+      "description": "[2023-10-11T17:00:00Z] latency_ms: 347ms (Threshold medium: 250.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.11,
+      "threshold": 0.1,
+      "severity": "high",
+      "description": "[2023-10-11T17:00:00Z] error_rate: 0.11 (Threshold high: 0.1)"
+    },
+    {
+      "metric": "disk_usage",
+      "value": 94.0,
+      "threshold": 85.0,
+      "severity": "medium",
+      "description": "[2023-10-11T17:00:00Z] disk_usage: 94% (Threshold medium: 85.0)"
+    },
+    {
+      "metric": "io_wait",
+      "value": 10.0,
+      "threshold": 10.0,
+      "severity": "medium",
+      "description": "[2023-10-11T17:00:00Z] io_wait: 10% (Threshold medium: 10.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T17:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T18:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T18:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T19:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "cpu_usage",
+      "value": 72.0,
+      "threshold": 70.0,
+      "severity": "low",
+      "description": "[2023-10-11T19:30:00Z] cpu_usage: 72% (Threshold low: 70.0)"
+    },
+    {
+      "metric": "latency_ms",
+      "value": 190.0,
+      "threshold": 150.0,
+      "severity": "low",
+      "description": "[2023-10-11T19:30:00Z] latency_ms: 190ms (Threshold low: 150.0)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.05,
+      "threshold": 0.03,
+      "severity": "medium",
+      "description": "[2023-10-11T19:30:00Z] error_rate: 0.05 (Threshold medium: 0.03)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T20:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T20:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T21:00:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    },
+    {
+      "metric": "error_rate",
+      "value": 0.02,
+      "threshold": 0.01,
+      "severity": "low",
+      "description": "[2023-10-11T21:30:00Z] error_rate: 0.02 (Threshold low: 0.01)"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1",
+      "action": "Optimisation et replanification des tâches de fond",
+      "target": "cron_scheduler",
+      "parameters": [
+        {
+          "key": "execution_interval_hours",
+          "value": "24"
+        },
+        {
+          "key": "target_time",
+          "value": "02:00Z"
+        },
+        {
+          "key": "io_priority",
+          "value": "idle"
+        }
+      ],
+      "benefit_estimate": "L'analyse temporelle des anomalies montre un conflit critique récurrent s'exécutant exactement toutes les 5 heures, saturant le CPU à 99% et l'I/O Wait à 14%. Décaler cette tâche de fond vers des heures creuses (2h00 du matin) supprimera ces pics de latence réguliers et stabilisera l'infrastructure."
+    },
+    {
+      "id": "2",
+      "action": "Mise à l'échelle horizontale (Auto-scaling)",
+      "target": "api_gateway",
+      "parameters": [
+        {
+          "key": "min_replicas",
+          "value": "3"
+        },
+        {
+          "key": "max_replicas",
+          "value": "8"
+        },
+        {
+          "key": "target_cpu_utilization_percentage",
+          "value": "70"
+        }
+      ],
+      "benefit_estimate": "L'API Gateway est actuellement signalée comme hors service (offline) en raison des surcharges d'appels et de la dégradation des autres composants. L'implémentation d'un auto-scaling horizontal garantira que le service reste hautement disponible et éliminera le taux d'erreur de plus de 12% observé lors des surcharges."
+    },
+    {
+      "id": "3",
+      "action": "Optimisation des performances de stockage",
+      "target": "database_storage",
+      "parameters": [
+        {
+          "key": "storage_type",
+          "value": "SSD GP3"
+        },
+        {
+          "key": "provisioned_iops",
+          "value": "3000"
+        },
+        {
+          "key": "throughput_mbps",
+          "value": "125"
+        }
+      ],
+      "benefit_estimate": "La métrique disk_usage atteint des niveaux critiques (jusqu'à 97%) de concert avec l'I/O Wait à 14% lors des phases d'anomalies de 5 heures. Le passage à un stockage SSD avec IOPS provisionnés résoudra ce goulot d'étranglement physique, empêchant les requêtes de se bloquer en file d'attente."
+    },
+    {
+      "id": "4",
+      "action": "Mise en place d'une stratégie de cache et connection pooling",
+      "target": "database",
+      "parameters": [
+        {
+          "key": "pool_size",
+          "value": "100"
+        },
+        {
+          "key": "cache_ttl_seconds",
+          "value": "300"
+        }
+      ],
+      "benefit_estimate": "Des micro-surcharges se répètent chaque après-midi entre 15h00 et 17h30, provoquant des hausses de latence à plus de 220ms. Le pooling de connexion et le cache soulageront la base de données en évitant les requêtes redondantes d'écriture/lecture, ramenant la latence sous le seuil acceptable de 150ms."
+    }
+  ],
+  "service_status_summary": {
+    "online": ["database", "cache"],
+    "degraded": [],
+    "offline": ["api_gateway"]
+  }
+}
